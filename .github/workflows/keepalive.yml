@@ -2,14 +2,22 @@ name: Supabase Database Keepalive
 
 on:
   schedule:
-    # Run every Monday and Thursday at 06:00 UTC (every 3-4 days)
-    - cron: '0 6 * * 1,4'
+    # Run twice daily (06:00 and 18:00 UTC) to guarantee the 7-day inactivity timer never approaches expiry
+    - cron: '0 6,18 * * *'
   workflow_dispatch:
 
 jobs:
-  ping:
+  keepalive:
     runs-on: ubuntu-latest
     steps:
-      - name: Ping Keepalive API
+      - name: Ping Keepalive API (Next.js & Supabase Transaction)
         run: |
-          curl -f -s -S https://www.taslimahwoli.com/api/cron/keepalive || true
+          echo "Dispatching keepalive ping to production..."
+          RESPONSE=$(curl -s -w "\nHTTP_STATUS:%{http_code}" https://www.taslimahwoli.com/api/cron/keepalive)
+          echo "$RESPONSE"
+          STATUS=$(echo "$RESPONSE" | grep "HTTP_STATUS" | cut -d':' -f2)
+          if [ "$STATUS" -ne 200 ]; then
+            echo "Keepalive failed with HTTP status $STATUS"
+            exit 1
+          fi
+          echo "Keepalive completed successfully."
