@@ -125,6 +125,8 @@ export function cmsJournalToPublic(journal: JournalEntryCMS, index: number): Jou
       role: 'Documentary Photographer & Researcher',
       avatar: '/taslimah_portrait.jpg',
     },
+    externalUrl: journal.externalUrl,
+    publicationName: journal.publicationName,
     sections,
   };
 

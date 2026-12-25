@@ -4,6 +4,7 @@ import React, { useState, useRef } from 'react';
 import Image from 'next/image';
 import { UploadCloud, Image as ImageIcon, CheckCircle, AlertCircle, Trash2, RefreshCw, Link as LinkIcon } from 'lucide-react';
 import { optimizeImageFile, formatBytes, validateImageFile } from '@/lib/cms-image';
+import { getStoredSession } from '@/lib/cms-client';
 
 interface ImageUploaderProps {
   label: string;
@@ -13,6 +14,7 @@ interface ImageUploaderProps {
   onChange: (url: string) => void;
   onAltChange?: (alt: string) => void;
   aspectRatioHint?: string;
+  folder?: string;
 }
 
 export const ImageUploader: React.FC<ImageUploaderProps> = ({
@@ -23,6 +25,7 @@ export const ImageUploader: React.FC<ImageUploaderProps> = ({
   onChange,
   onAltChange,
   aspectRatioHint = 'Landscape or portrait (auto-adjusted)',
+  folder = 'uploads',
 }) => {
   const [isDragging, setIsDragging] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
@@ -44,13 +47,35 @@ export const ImageUploader: React.FC<ImageUploaderProps> = ({
 
     try {
       setIsProcessing(true);
-      const result = await optimizeImageFile(file, { maxWidth: 2400, maxHeight: 2400, quality: 0.86 });
-      onChange(result.dataUrl);
+      const result = await optimizeImageFile(file, { maxWidth: 2400, maxHeight: 2400, quality: 0.85 });
+
+      // Convert optimized dataUrl to Blob/File and upload to Supabase Storage CDN (/api/cms/media)
+      const blobRes = await fetch(result.dataUrl);
+      const blob = await blobRes.blob();
+      const uploadFile = new File([blob], result.filename, { type: result.format });
+
+      const formData = new FormData();
+      formData.append('file', uploadFile);
+      formData.append('folder', folder);
+
+      const session = getStoredSession();
+      const uploadRes = await fetch('/api/cms/media', {
+        method: 'POST',
+        headers: session?.token ? { Authorization: `Bearer ${session.token}` } : {},
+        body: formData,
+      });
+
+      const uploadData = await uploadRes.json();
+      if (!uploadRes.ok || !uploadData.url) {
+        throw new Error(uploadData.error || 'CDN upload failed. Please sign in again and retry.');
+      }
+
+      onChange(uploadData.url);
       setCompressionInfo(
-        `Optimized: ${formatBytes(result.originalSize)} → ${formatBytes(result.optimizedSize)} (${result.format.replace('image/', '').toUpperCase()})`
+        `Optimized & uploaded to CDN: ${formatBytes(result.originalSize)} → ${formatBytes(result.optimizedSize)} (${result.format.replace('image/', '').toUpperCase()})`
       );
     } catch (err: any) {
-      setErrorMsg(err?.message || 'Failed to process image');
+      setErrorMsg(err?.message || 'Failed to process or upload image');
     } finally {
       setIsProcessing(false);
     }

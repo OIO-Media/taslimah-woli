@@ -13,6 +13,7 @@ import {
   ChevronRight,
   Quote,
   Sparkles,
+  ExternalLink,
 } from 'lucide-react';
 import { JournalEntry, JOURNALS_DATA } from '@/lib/journals-data';
 import { optimizeImageUrl, DARK_BLUR_DATA_URL } from '@/lib/image-utils';
@@ -174,9 +175,21 @@ export const JournalReadingView: React.FC<JournalReadingViewProps> = ({
               </span>
             </>
           )}
+          {journal.externalUrl && (
+            <>
+              <span>/</span>
+              <a
+                href={journal.externalUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#18191b] text-[#eeefef] hover:bg-[#3e4143] text-[10px] font-semibold tracking-wider uppercase transition-colors"
+              >
+                <span>Read on {journal.publicationName || 'Publication'}</span>
+                <ExternalLink className="w-3 h-3" />
+              </a>
+            </>
+          )}
         </div>
-
-        {/* Author Byline */}
         <div className="flex items-center gap-3.5 mb-10 p-3 rounded-xl bg-white/40 border border-[#caccca]">
           <div className="relative w-11 h-11 rounded-full overflow-hidden shrink-0 border border-white/80 shadow-xs">
             <Image

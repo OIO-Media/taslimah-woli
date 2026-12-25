@@ -35,6 +35,8 @@ export interface JournalEntry {
     role: string;
     avatar: string;
   };
+  externalUrl?: string;
+  publicationName?: string;
   sections: JournalArticleSection[];
 }
 

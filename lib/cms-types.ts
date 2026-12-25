@@ -102,6 +102,8 @@ export interface JournalEntryCMS {
   excerpt: string;
   bodyHtml?: string;
   paragraphs: string[];
+  externalUrl?: string;
+  publicationName?: string;
   order: number;
   status: ContentStatus;
 }
