@@ -65,7 +65,7 @@ export const CategoryModal: React.FC<CategoryModalProps> = ({ item, onClose }) =
   return (
     <div
       id="category-gallery-modal"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[#18191b]/80 backdrop-blur-md text-[#18191b] p-0 sm:p-6 md:p-10 animate-fade-in"
+      className="fixed inset-0 z-[100] flex items-center justify-center bg-[#18191b]/80 backdrop-blur-md text-[#18191b] p-0 sm:p-6 md:p-10 animate-fade-in"
       onClick={onClose}
     >
       <div

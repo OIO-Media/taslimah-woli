@@ -232,5 +232,18 @@ function extractNarrative(text?: string): string[] {
  * Falls back to undefined (component will use default aspect).
  */
 function detectAspect(photo: GalleryPhoto): 'portrait' | 'landscape' | 'square' | undefined {
-  return (photo as any).aspect || undefined;
+  if ((photo as any).aspect) return (photo as any).aspect;
+  if (photo.exif) {
+    const match = photo.exif.match(/(\d{3,5})\s*[x×]\s*(\d{3,5})/i);
+    if (match) {
+      const w = parseInt(match[1], 10);
+      const h = parseInt(match[2], 10);
+      if (w > 0 && h > 0) {
+        if (w > h * 1.05) return 'landscape';
+        if (h > w * 1.05) return 'portrait';
+        return 'square';
+      }
+    }
+  }
+  return undefined;
 }

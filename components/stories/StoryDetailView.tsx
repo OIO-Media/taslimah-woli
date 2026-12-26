@@ -279,18 +279,26 @@ export const StoryDetailView: React.FC<StoryDetailViewProps> = ({
             </div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10">
-            {project.photos.map((photo, pIdx) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-10 items-start">
+            {project.photos.map((photo, pIdx) => {
+              const aspectClass =
+                photo.aspect === 'landscape'
+                  ? 'aspect-[4/3]'
+                  : photo.aspect === 'square'
+                  ? 'aspect-square'
+                  : 'aspect-[3/4]';
+              return (
               <div
                 key={photo.id}
                 onClick={() => setSelectedPhotoIndex(pIdx)}
                 className="group cursor-pointer space-y-3"
               >
-                <div className="relative aspect-[4/5] sm:aspect-[3/4] w-full rounded-[20px] overflow-hidden bg-[#18191b] border border-[#caccca] shadow-md transition-all duration-500 group-hover:shadow-2xl">
+                <div className={`relative ${aspectClass} w-full rounded-[20px] overflow-hidden bg-[#18191b] border border-[#caccca] shadow-md transition-all duration-500 group-hover:shadow-2xl`}>
                   <PortfolioImage
                     src={photo.url}
                     alt={photo.caption}
                     context="grid"
+                    priority={pIdx < 2}
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="filter contrast-[1.03] transition-transform duration-700 group-hover:scale-104"
                   />
@@ -313,7 +321,8 @@ export const StoryDetailView: React.FC<StoryDetailViewProps> = ({
                   )}
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </section>
 
@@ -395,7 +404,7 @@ export const StoryDetailView: React.FC<StoryDetailViewProps> = ({
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-50 bg-black/95 backdrop-blur-xl flex flex-col justify-between p-4 sm:p-6"
+            className="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex flex-col justify-between p-4 sm:p-6"
             onClick={() => setSelectedPhotoIndex(null)}
             onTouchStart={handleLightboxTouchStart}
             onTouchEnd={handleLightboxTouchEnd}
@@ -429,6 +438,7 @@ export const StoryDetailView: React.FC<StoryDetailViewProps> = ({
                   src={project.photos[selectedPhotoIndex].url}
                   alt={project.photos[selectedPhotoIndex].caption}
                   context="lightbox"
+                  sizes="(max-width: 768px) 96vw, 1400px"
                   className="object-contain"
                   priority
                 />

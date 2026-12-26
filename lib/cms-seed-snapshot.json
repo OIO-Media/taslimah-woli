@@ -18,35 +18,78 @@
     "portraitImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/about/taslimah-profile.webp",
     "credibilityItems": [
       {
-        "id": "cred-1",
+        "id": "cred-artx",
         "order": 0,
-        "title": "ART X Lagos · Tell That Story · Uncover Naija",
-        "category": "Commissions & Features"
+        "category": "Commissions & Features",
+        "title": "ART X Lagos — ART X Icon: The Masterclass (2025)",
+        "url": "https://www.artxlagos.com/editorial/announcing-the-photographers-recognised-for-excellence-in-the-art-x-icon-the-masterclass-2025"
       },
       {
-        "id": "cred-2",
+        "id": "cred-uncover-feature",
         "order": 1,
-        "title": "“Women Street Photographers” (Italy) · Uncover Naija Exhibition",
-        "category": "Exhibitions"
+        "category": "Commissions & Features",
+        "title": "Uncover Naija Arts Project — Featured Artist",
+        "url": "https://sterling.ng/uncover-naija/artist/?artist=taslimah-woli"
       },
       {
-        "id": "cred-3",
+        "id": "cred-rezlogue",
         "order": 2,
-        "title": "The Photographer's Studio Visit with Amanda Iheme (Alliance Française Lagos)",
-        "category": "Critiques & Masterclasses"
+        "category": "Commissions & Features",
+        "title": "Rezlogue — \"Home, Faith and Community Making\"",
+        "url": "https://www.rezlogue.com/home-faith-and-community-making/"
       },
       {
-        "id": "cred-4",
+        "id": "cred-tell-that-story",
         "order": 3,
-        "title": "Open Arts (Kaduna) · Rongo Art Foundation (Benin City)",
-        "category": "Artist Residencies"
+        "category": "Commissions & Features",
+        "title": "Tell That Story"
       },
       {
-        "id": "cred-5",
-        "url": "/journals?journal=architecture-of-promises",
+        "id": "cred-uncover-exhibition",
         "order": 4,
-        "title": "Essay “The Architecture of Promises” · Grant-supported project “Wood, Becoming”",
-        "category": "Published Essay & Grants"
+        "category": "Exhibitions",
+        "title": "Uncover Naija Exhibition",
+        "url": "https://uncovernaija.com/participants"
+      },
+      {
+        "id": "cred-wsp",
+        "order": 5,
+        "category": "Exhibitions",
+        "title": "\"Women Street Photographers\" (Italy)"
+      },
+      {
+        "id": "cred-amanda",
+        "order": 6,
+        "category": "Critiques & Masterclasses",
+        "title": "The Photographer's Studio Visit with Amanda Iheme (Alliance Française Lagos)"
+      },
+      {
+        "id": "cred-open-arts",
+        "order": 7,
+        "category": "Artist Residencies",
+        "title": "Open Arts (Kaduna)",
+        "url": "https://www.openartsworld.org/blog/taslimah-woli-joins-open-arts"
+      },
+      {
+        "id": "cred-rongo",
+        "order": 8,
+        "category": "Artist Residencies",
+        "title": "Rongo Art Foundation (Benin City)",
+        "url": "https://rongo-foundation.com"
+      },
+      {
+        "id": "cred-jaylit",
+        "order": 9,
+        "category": "Published Essay & Grants",
+        "title": "Essay \"The Architecture of Promises\" (JAY Lit)",
+        "url": "https://jaylit.com/the-architecture-of-promises/"
+      },
+      {
+        "id": "cred-wood-grant",
+        "order": 10,
+        "category": "Published Essay & Grants",
+        "title": "Grant-supported project \"Wood, Becoming\"",
+        "url": "/stories?project=wood-becoming"
       }
     ]
   },
@@ -230,7 +273,7 @@
         {
           "id": "ps-at-the-palace-gates",
           "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/at-the-palace-gates.webp",
-          "exif": "2400x1800 · Archival Digital",
+          "exif": "1800x2400 · Archival Digital",
           "order": 2,
           "caption": "At the Palace Gates — People and Spaces, Nigeria."
         },
@@ -265,7 +308,7 @@
         {
           "id": "ps-the-threshold",
           "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/the-threshold.webp",
-          "exif": "2400x1800 · Archival Digital",
+          "exif": "1673x2231 · Archival Digital",
           "order": 7,
           "caption": "The Threshold — People and Spaces, Nigeria."
         }
@@ -1001,7 +1044,7 @@
       "commissionType": "Institutional Documentation"
     }
   ],
-  "lastUpdated": "2026-12-26T17:54:53.880Z",
+  "lastUpdated": "2026-12-26T18:49:35.322Z",
   "bodiesOfWork": [
     {
       "id": "people-and-places",
@@ -1028,7 +1071,7 @@
         {
           "id": "ps-at-the-palace-gates",
           "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/at-the-palace-gates.webp",
-          "exif": "2400x1800 · Archival Digital",
+          "exif": "1800x2400 · Archival Digital",
           "order": 2,
           "caption": "At the Palace Gates — People and Spaces, Nigeria."
         },
@@ -1063,7 +1106,7 @@
         {
           "id": "ps-the-threshold",
           "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/the-threshold.webp",
-          "exif": "2400x1800 · Archival Digital",
+          "exif": "1673x2231 · Archival Digital",
           "order": 7,
           "caption": "The Threshold — People and Spaces, Nigeria."
         }

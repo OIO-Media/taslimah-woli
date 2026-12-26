@@ -91,7 +91,7 @@ export const PortfolioImage: React.FC<PortfolioImageProps> = ({
           setIsLoaded(true);
           if (onLoad) onLoad(e);
         }}
-        className={`object-cover transition-all duration-700 ease-out select-none ${className}`}
+        className={`${className.includes('object-contain') ? '' : 'object-cover '}transition-all duration-700 ease-out select-none ${className}`}
         {...props}
       />
     </div>

@@ -20,24 +20,24 @@ export const IMAGE_CONTEXT_CONFIG: Record<ImageContext, ImageContextOptions> = {
   },
   grid: {
     maxWidth: 1080,
-    quality: 78,
+    quality: 75,
     sizes: '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw',
   },
   coverflow: {
-    maxWidth: 1400,
-    quality: 80,
+    maxWidth: 1200,
+    quality: 76,
     sizes: '(max-width: 768px) 90vw, (max-width: 1280px) 65vw, 900px',
   },
   hero: {
     maxWidth: 1920,
-    quality: 82,
+    quality: 80,
     sizes: '100vw',
     priority: true,
   },
   lightbox: {
-    maxWidth: 2560,
-    quality: 86,
-    sizes: '100vw',
+    maxWidth: 1920,
+    quality: 82,
+    sizes: '(max-width: 768px) 96vw, 1400px',
   },
 };
 
