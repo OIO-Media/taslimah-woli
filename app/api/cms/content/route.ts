@@ -32,11 +32,11 @@ export async function GET(req: NextRequest) {
       );
     }
 
-    // Publicly available published content from Supabase
+    // Publicly available published content from Supabase (Edge-cached with instant stale-while-revalidate)
     const dbPublished = await getPublishedContentFromDB();
     return NextResponse.json(
       { content: dbPublished || cachedContent },
-      { headers: { 'Cache-Control': 'public, s-maxage=15, stale-while-revalidate=60' } }
+      { headers: { 'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=86400' } }
     );
   } catch {
     return NextResponse.json({ content: cachedContent });
