@@ -28,6 +28,7 @@ export const LayoutA_Stacked: React.FC<LayoutAProps> = ({
   const targetIndexRef = useRef(0);
   const isProgrammaticScrollRef = useRef(false);
   const scrollTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const scrollRafRef = useRef<number | null>(null);
   const isDraggingScrubRef = useRef(false);
 
   const totalItems = displayItems.length;
@@ -152,44 +153,48 @@ export const LayoutA_Stacked: React.FC<LayoutAProps> = ({
     };
   }, [handleNext, handlePrev]);
 
-  // Fluid scroll handler: calculates real-time scrollProgress (0 to 1) and active panel index
+  // Fluid scroll handler: rAF-throttled to avoid 60+ React re-renders per second
   const handleScroll = useCallback(() => {
-    if (!containerRef.current) return;
-    const container = containerRef.current;
-    const { scrollLeft, scrollWidth, clientWidth } = container;
-    const maxScroll = Math.max(1, scrollWidth - clientWidth);
+    if (scrollRafRef.current !== null) return;
+    scrollRafRef.current = window.requestAnimationFrame(() => {
+      scrollRafRef.current = null;
+      if (!containerRef.current) return;
+      const container = containerRef.current;
+      const { scrollLeft, scrollWidth, clientWidth } = container;
+      const maxScroll = Math.max(1, scrollWidth - clientWidth);
 
-    const ratio = Math.min(1, Math.max(0, scrollLeft / maxScroll));
-    setScrollProgress(ratio);
+      const ratio = Math.min(1, Math.max(0, scrollLeft / maxScroll));
+      setScrollProgress(ratio);
 
-    if (!isProgrammaticScrollRef.current) {
-      if (scrollLeft <= 12) {
-        targetIndexRef.current = 0;
-        setCurrentIndex(0);
-        return;
-      }
-      if (scrollLeft >= maxScroll - 12) {
-        targetIndexRef.current = totalItems - 1;
-        setCurrentIndex(totalItems - 1);
-        return;
-      }
+      if (!isProgrammaticScrollRef.current) {
+        if (scrollLeft <= 12) {
+          targetIndexRef.current = 0;
+          setCurrentIndex(0);
+          return;
+        }
+        if (scrollLeft >= maxScroll - 12) {
+          targetIndexRef.current = totalItems - 1;
+          setCurrentIndex(totalItems - 1);
+          return;
+        }
 
-      const children = Array.from(container.children) as HTMLElement[];
-      if (children.length > 0) {
-        const baseOffset = children[0].offsetLeft;
-        let closestIdx = 0;
-        let minDiff = Infinity;
-        children.forEach((child, i) => {
-          const diff = Math.abs(child.offsetLeft - baseOffset - scrollLeft);
-          if (diff < minDiff) {
-            minDiff = diff;
-            closestIdx = i;
-          }
-        });
-        targetIndexRef.current = closestIdx;
-        setCurrentIndex(closestIdx);
+        const children = Array.from(container.children) as HTMLElement[];
+        if (children.length > 0) {
+          const baseOffset = children[0].offsetLeft;
+          let closestIdx = 0;
+          let minDiff = Infinity;
+          children.forEach((child, i) => {
+            const diff = Math.abs(child.offsetLeft - baseOffset - scrollLeft);
+            if (diff < minDiff) {
+              minDiff = diff;
+              closestIdx = i;
+            }
+          });
+          targetIndexRef.current = closestIdx;
+          setCurrentIndex(closestIdx);
+        }
       }
-    }
+    });
   }, [totalItems]);
 
   // Sync scroll position on mount
@@ -346,7 +351,7 @@ export const LayoutA_Stacked: React.FC<LayoutAProps> = ({
                 <PortfolioImage
                   src={item.image}
                   alt={item.imageAlt}
-                  context="hero"
+                  context="coverflow"
                   priority={idx < 2}
                   containerClassName="w-full h-full"
                   sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 50vw"

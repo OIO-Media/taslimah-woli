@@ -1,0 +1,1393 @@
+{
+  "about": {
+    "email": "taslimahwoli@gmail.com",
+    "phone": "Available on request",
+    "socials": {
+      "facebook": "https://facebook.com",
+      "linkedin": "https://linkedin.com",
+      "whatsapp": "https://wa.me/2348117355339",
+      "instagram": "https://instagram.com"
+    },
+    "location": "Nigeria · Operating Nationally & Across Africa",
+    "portraitAlt": "Taslimah Woli — Documentary Photographer & Spatial Researcher",
+    "bioParagraphs": [
+      "Taslimah Woli is a documentary photographer based in Nigeria, working across Africa and internationally. Her practice is centered on people, architecture, and the relationship between people and the spaces they inhabit. Alongside personal documentary projects, she undertakes editorial, architectural, and institutional commissions, and is beginning to explore film.",
+      "Her background in architecture directly shapes her visual instinct. She works with strong perspective, geometry, and the rule of thirds, positioning people in relation to buildings and inhabited space rather than in isolation. Her images carry a characteristic distance and quietness—favoring research, spatial sensitivity, and sustained observation over spectacle.",
+      "She works for magazines, publications, cultural organisations, institutions, and selected brands. Her practice unites photographic rigor with architectural understanding and investigative writing, researching the context of what she documents rather than focusing solely on aesthetics."
+    ],
+    "portraitImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/about/taslimah-profile.webp",
+    "credibilityItems": [
+      {
+        "id": "cred-1",
+        "order": 0,
+        "title": "ART X Lagos · Tell That Story · Uncover Naija",
+        "category": "Commissions & Features"
+      },
+      {
+        "id": "cred-2",
+        "order": 1,
+        "title": "“Women Street Photographers” (Italy) · Uncover Naija Exhibition",
+        "category": "Exhibitions"
+      },
+      {
+        "id": "cred-3",
+        "order": 2,
+        "title": "The Photographer's Studio Visit with Amanda Iheme (Alliance Française Lagos)",
+        "category": "Critiques & Masterclasses"
+      },
+      {
+        "id": "cred-4",
+        "order": 3,
+        "title": "Open Arts (Kaduna) · Rongo Art Foundation (Benin City)",
+        "category": "Artist Residencies"
+      },
+      {
+        "id": "cred-5",
+        "url": "/journals?journal=architecture-of-promises",
+        "order": 4,
+        "title": "Essay “The Architecture of Promises” · Grant-supported project “Wood, Becoming”",
+        "category": "Published Essay & Grants"
+      }
+    ]
+  },
+  "prints": [
+    {
+      "id": "print-01",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/a-moment-of-stillness.webp",
+      "order": 0,
+      "paper": "Hahnemühle Photo Rag 308gsm (100% Cotton)",
+      "sizes": [
+        {
+          "id": "size-print-01-0",
+          "label": "Studio Edition",
+          "price": "$650",
+          "inStock": true,
+          "dimensions": "16 × 20 in (40 × 50 cm)"
+        },
+        {
+          "id": "size-print-01-1",
+          "label": "Gallery Edition",
+          "price": "$1,250",
+          "inStock": true,
+          "dimensions": "24 × 36 in (60 × 90 cm)"
+        },
+        {
+          "id": "size-print-01-2",
+          "label": "Exhibition Edition",
+          "price": "$2,200",
+          "inStock": true,
+          "dimensions": "30 × 45 in (75 × 115 cm)"
+        }
+      ],
+      "title": "A Moment of Stillness",
+      "medium": "Archival Pigment Print on Cotton Rag",
+      "series": "People and Spaces",
+      "status": "published",
+      "description": "From the People and Places series. Hand-signed and numbered in graphite on recto, accompanied by stamped certificate of authenticity.",
+      "editionSize": "Edition of 15 + 2 Artist Proofs"
+    },
+    {
+      "id": "print-02",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/at-the-palace-gates.webp",
+      "order": 1,
+      "paper": "Canson Infinity Platine Fibre Rag 310gsm",
+      "sizes": [
+        {
+          "id": "size-print-02-0",
+          "label": "Studio Edition",
+          "price": "$700",
+          "inStock": true,
+          "dimensions": "16 × 20 in (40 × 50 cm)"
+        },
+        {
+          "id": "size-print-02-1",
+          "label": "Gallery Edition",
+          "price": "$1,400",
+          "inStock": true,
+          "dimensions": "24 × 36 in (60 × 90 cm)"
+        },
+        {
+          "id": "size-print-02-2",
+          "label": "Exhibition Edition",
+          "price": "$2,400",
+          "inStock": true,
+          "dimensions": "30 × 45 in (75 × 115 cm)"
+        }
+      ],
+      "title": "At the Palace Gates",
+      "medium": "Archival Carbon Pigment Print",
+      "series": "People and Spaces",
+      "status": "published",
+      "description": "From the Campus series. Spatial study of modernist institutional concrete under clear equatorial daylight.",
+      "editionSize": "Edition of 12 + 2 Artist Proofs"
+    },
+    {
+      "id": "print-03",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/the-threshold.webp",
+      "order": 2,
+      "paper": "Ilford Multigrade FB Classic 255gsm",
+      "sizes": [
+        {
+          "id": "size-print-03-0",
+          "label": "Studio Edition",
+          "price": "$750",
+          "inStock": true,
+          "dimensions": "16 × 20 in (40 × 50 cm)"
+        },
+        {
+          "id": "size-print-03-1",
+          "label": "Gallery Edition",
+          "price": "$1,500",
+          "inStock": true,
+          "dimensions": "24 × 36 in (60 × 90 cm)"
+        }
+      ],
+      "title": "The Threshold",
+      "medium": "Archival Silver Gelatin Print",
+      "series": "People and Spaces",
+      "status": "published",
+      "description": "From Built for Another Time. Weathered architectural facade and geometric shadows, printed with deep tonal range.",
+      "editionSize": "Edition of 10 + 2 Artist Proofs"
+    },
+    {
+      "id": "print-04",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/01.webp",
+      "order": 3,
+      "paper": "Hahnemühle Photo Rag Baryta 315gsm",
+      "sizes": [
+        {
+          "id": "size-print-04-0",
+          "label": "Studio Edition",
+          "price": "$800",
+          "inStock": true,
+          "dimensions": "16 × 20 in (40 × 50 cm)"
+        },
+        {
+          "id": "size-print-04-1",
+          "label": "Gallery Edition",
+          "price": "$1,600",
+          "inStock": true,
+          "dimensions": "24 × 36 in (60 × 90 cm)"
+        }
+      ],
+      "title": "Wood, Becoming I",
+      "medium": "Archival Pigment Print on Cotton Rag",
+      "series": "Wood, Becoming",
+      "status": "published",
+      "description": "From the grant-supported research project Wood, Becoming. Timber texture and riverbank geometry, printed on archival baryta.",
+      "editionSize": "Edition of 10 + 2 Artist Proofs"
+    },
+    {
+      "id": "print-05",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/01.webp",
+      "order": 4,
+      "paper": "Canson Infinity Platine Fibre Rag 310gsm",
+      "sizes": [
+        {
+          "id": "size-print-05-0",
+          "label": "Studio Edition",
+          "price": "$650",
+          "inStock": true,
+          "dimensions": "16 × 20 in (40 × 50 cm)"
+        },
+        {
+          "id": "size-print-05-1",
+          "label": "Gallery Edition",
+          "price": "$1,300",
+          "inStock": true,
+          "dimensions": "24 × 36 in (60 × 90 cm)"
+        }
+      ],
+      "title": "Built for Another Time I",
+      "medium": "Archival Pigment Print",
+      "series": "Built for Another Time",
+      "status": "published",
+      "description": "From People and Places. Architectural figure study balancing deep natural shadows against geometric residential facades.",
+      "editionSize": "Edition of 15 + 2 Artist Proofs"
+    }
+  ],
+  "stories": [
+    {
+      "id": "people-and-places",
+      "year": "2022 – Present",
+      "order": 0,
+      "title": "People and Spaces",
+      "photos": [
+        {
+          "id": "ps-a-moment-of-stillness",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/a-moment-of-stillness.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 0,
+          "caption": "A Moment of Stillness — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-almajiri-boys",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/almajiri-boys.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 1,
+          "caption": "Almajiri Boys — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-at-the-palace-gates",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/at-the-palace-gates.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 2,
+          "caption": "At the Palace Gates — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-between-services",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/between-services.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 3,
+          "caption": "Between Services — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-children-at-play",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/children-at-play.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 4,
+          "caption": "Children at Play — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-passage",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/passage.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 5,
+          "caption": "Passage — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-the-cross",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/the-cross.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 6,
+          "caption": "The Cross — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-the-threshold",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/the-threshold.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 7,
+          "caption": "The Threshold — People and Spaces, Nigeria."
+        }
+      ],
+      "status": "published",
+      "location": "Nigeria",
+      "subtitle": "Documentary Series · Inhabited Environments",
+      "coverImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/a-moment-of-stillness.webp",
+      "leadParagraph": "My most expansive body of work, observing people in relation to the spaces they inhabit. Rooted in architectural training, each composition considers how built forms, domestic thresholds, and streets frame daily human presence.",
+      "projectStatement": "My most expansive body of work, observing people in relation to the spaces they inhabit. Rooted in architectural training, each composition considers how built forms, domestic thresholds, and streets frame daily human presence."
+    },
+    {
+      "id": "campus",
+      "year": "2023 – Present",
+      "order": 1,
+      "title": "Campus",
+      "photos": [
+        {
+          "id": "campus-01",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/01.webp",
+          "exif": "2400x1600 · Archival Digital",
+          "order": 0,
+          "caption": "Campus Study I — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-02",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/02.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 1,
+          "caption": "Campus Study II — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-03",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/03.webp",
+          "exif": "1801x2400 · Archival Digital",
+          "order": 2,
+          "caption": "Campus Study III — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-04",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/04.webp",
+          "exif": "1800x2400 · Archival Digital",
+          "order": 3,
+          "caption": "Campus Study IV — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-05",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/05.webp",
+          "exif": "1802x2400 · Archival Digital",
+          "order": 4,
+          "caption": "Campus Study V — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-06",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/06.webp",
+          "exif": "1800x2400 · Archival Digital",
+          "order": 5,
+          "caption": "Campus Study VI — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-07",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/07.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 6,
+          "caption": "Campus Study VII — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-08",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/08.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 7,
+          "caption": "Campus Study VIII — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-09",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/09.webp",
+          "exif": "1800x2400 · Archival Digital",
+          "order": 8,
+          "caption": "Campus Study IX — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-10",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/10.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 9,
+          "caption": "Campus Study X — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-11",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/11.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 10,
+          "caption": "Campus Study XI — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-12",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/12.webp",
+          "exif": "1800x2400 · Archival Digital",
+          "order": 11,
+          "caption": "Campus Study XII — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-13",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/13.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 12,
+          "caption": "Campus Study XIII — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-14",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/14.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 13,
+          "caption": "Campus Study XIV — Architectural & Student Presence, Nigeria."
+        }
+      ],
+      "status": "published",
+      "location": "Nigeria",
+      "subtitle": "Spatial Study · Institutional Grounds",
+      "coverImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/01.webp",
+      "leadParagraph": "An architectural and documentary inquiry into institutional grounds, modernist walkways, and student rhythms—reviewed and validated at the Photographer's Studio Visit with Amanda Iheme at Alliance Française Lagos.",
+      "projectStatement": "An architectural and documentary inquiry into institutional grounds, modernist walkways, and student rhythms—reviewed and validated at the Photographer's Studio Visit with Amanda Iheme at Alliance Française Lagos."
+    },
+    {
+      "id": "built-for-another-time",
+      "year": "In Development",
+      "order": 2,
+      "title": "Built for Another Time",
+      "photos": [
+        {
+          "id": "bfat-01",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/01.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 0,
+          "caption": "Built for Another Time, Plate I — Nigeria."
+        },
+        {
+          "id": "bfat-02",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/02.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 1,
+          "caption": "Built for Another Time, Plate II — Nigeria."
+        },
+        {
+          "id": "bfat-03",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/03.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 2,
+          "caption": "Built for Another Time, Plate III — Nigeria."
+        },
+        {
+          "id": "bfat-04",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/04.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 3,
+          "caption": "Built for Another Time, Plate IV — Nigeria."
+        },
+        {
+          "id": "bfat-05",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/05.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 4,
+          "caption": "Built for Another Time, Plate V — Nigeria."
+        },
+        {
+          "id": "bfat-06",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/06.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 5,
+          "caption": "Built for Another Time, Plate VI — Nigeria."
+        },
+        {
+          "id": "bfat-07",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/07.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 6,
+          "caption": "Built for Another Time, Plate VII — Nigeria."
+        },
+        {
+          "id": "bfat-08",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/08.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 7,
+          "caption": "Built for Another Time, Plate VIII — Nigeria."
+        },
+        {
+          "id": "bfat-09",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/09.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 8,
+          "caption": "Built for Another Time, Plate IX — Nigeria."
+        },
+        {
+          "id": "bfat-10",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/10.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 9,
+          "caption": "Built for Another Time, Plate X — Nigeria."
+        },
+        {
+          "id": "bfat-11",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/11.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 10,
+          "caption": "Built for Another Time, Plate XI — Nigeria."
+        },
+        {
+          "id": "bfat-12",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/12.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 11,
+          "caption": "Built for Another Time, Plate XII — Nigeria."
+        },
+        {
+          "id": "bfat-13",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/13.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 12,
+          "caption": "Built for Another Time, Plate XIII — Nigeria."
+        },
+        {
+          "id": "bfat-14",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/14.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 13,
+          "caption": "Built for Another Time, Plate XIV — Nigeria."
+        }
+      ],
+      "status": "published",
+      "location": "Nigeria",
+      "subtitle": "In Development · Architectural Documentary",
+      "coverImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/01.webp",
+      "leadParagraph": "An ongoing project in development, demonstrating the architectural rigor and spatial eye brought to editorial and commissioned documentary work.",
+      "projectStatement": "An ongoing project in development, demonstrating the architectural rigor and spatial eye brought to editorial and commissioned documentary work."
+    },
+    {
+      "id": "wood-becoming",
+      "year": "In Development",
+      "order": 3,
+      "title": "Wood, Becoming",
+      "photos": [
+        {
+          "id": "wood-01",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/01.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 0,
+          "caption": "Wood, Becoming, Plate I — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-02",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/02.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 1,
+          "caption": "Wood, Becoming, Plate II — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-03",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/03.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 2,
+          "caption": "Wood, Becoming, Plate III — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-04",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/04.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 3,
+          "caption": "Wood, Becoming, Plate IV — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-05",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/05.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 4,
+          "caption": "Wood, Becoming, Plate V — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-06",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/06.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 5,
+          "caption": "Wood, Becoming, Plate VI — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-07",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/07.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 6,
+          "caption": "Wood, Becoming, Plate VII — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-08",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/08.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 7,
+          "caption": "Wood, Becoming, Plate VIII — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-09",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/09.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 8,
+          "caption": "Wood, Becoming, Plate IX — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-10",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/10.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 9,
+          "caption": "Wood, Becoming, Plate X — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-11",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/11.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 10,
+          "caption": "Wood, Becoming, Plate XI — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-12",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/12.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 11,
+          "caption": "Wood, Becoming, Plate XII — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-13",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/13.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 12,
+          "caption": "Wood, Becoming, Plate XIII — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-14",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/14.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 13,
+          "caption": "Wood, Becoming, Plate XIV — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-15",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/15.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 14,
+          "caption": "Wood, Becoming, Plate XV — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-16",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/16.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 15,
+          "caption": "Wood, Becoming, Plate XVI — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-17",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/17.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 16,
+          "caption": "Wood, Becoming, Plate XVII — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-18",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/18.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 17,
+          "caption": "Wood, Becoming, Plate XVIII — Materiality & Labor, Nigeria."
+        }
+      ],
+      "status": "published",
+      "location": "Nigeria",
+      "subtitle": "In Development · Research-Led Documentary",
+      "coverImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/01.webp",
+      "leadParagraph": "A research-led documentary project supported by grants, investigating timber extraction, sawmill waterways, and woodworking traditions in Nigeria. This project marks the direction my personal practice is moving toward.",
+      "projectStatement": "A research-led documentary project supported by grants, investigating timber extraction, sawmill waterways, and woodworking traditions in Nigeria. This project marks the direction my personal practice is moving toward."
+    }
+  ],
+  "version": 1,
+  "homeHero": {
+    "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/a-moment-of-stillness.webp",
+    "tagline": "DOCUMENTARY PHOTOGRAPHY & SPATIAL RESEARCH",
+    "imageAlt": "A Moment of Stillness — Documentary photography by Taslimah Woli",
+    "subtitle": "PEOPLE, ARCHITECTURE & INHABITED SPACE",
+    "titleLine1": "TASLIMAH",
+    "titleLine2": "WOLI",
+    "scrollPrompt": "EXPLORE BODIES OF WORK"
+  },
+  "journals": [
+    {
+      "id": "architecture-of-promises",
+      "date": "December 2025",
+      "order": 0,
+      "title": "The Architecture of Promises",
+      "author": {
+        "name": "Taslimah Woli",
+        "role": "Documentary Photographer & Researcher",
+        "avatar": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/about/taslimah-profile.webp"
+      },
+      "status": "published",
+      "chapter": "Essay 01",
+      "excerpt": "I found myself walking through empty school corridors in Ibadan, drawn to buildings that once buzzed with the voices of school children but now echo only with my footsteps.",
+      "location": "Ibadan, Nigeria",
+      "readTime": "6 min read",
+      "subtitle": "Published in JAY Lit — On Empty School Corridors, Memory & Nigerian Space",
+      "coverImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/journals/jaylit.webp",
+      "paragraphs": [
+        "I found myself walking through empty school corridors in Ibadan, drawn to buildings that once buzzed with the voices of school children but now echo only with my footsteps. The covered walkway stretches ahead of me, its damaged ceiling creating patterns of light and shadow on concrete that shows its age in stains and cracks.",
+        "Published in JAY Lit, this essay reflects on architectural intention, civic memory, and the quiet aftermath of public institutions built for another era."
+      ],
+      "externalUrl": "https://jaylit.com/the-architecture-of-promises/",
+      "publicationName": "JAY Lit"
+    },
+    {
+      "id": "isele-photo-essay",
+      "date": "August 2025",
+      "order": 1,
+      "title": "Photo Essay: Taslimah Woli",
+      "author": {
+        "name": "Taslimah Woli",
+        "role": "Documentary Photographer & Researcher",
+        "avatar": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/about/taslimah-profile.webp"
+      },
+      "status": "published",
+      "chapter": "Essay 02",
+      "excerpt": "Concept Statement: \"This is what rituals are for. We do spiritual ceremonies as human beings in order to create a safe resting place for our most complicated feelings of joy or trauma.\"",
+      "location": "Nigeria",
+      "readTime": "5 min read",
+      "subtitle": "Published in Isele Magazine — Ritual, Presence & Spatial Observation",
+      "coverImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/journals/isele.webp",
+      "paragraphs": [
+        "Concept Statement: \"This is what rituals are for. We do spiritual ceremonies as human beings in order to create a safe resting place for our most complicated feelings of joy or trauma.\"",
+        "Featured in Isele Magazine (August 2025), this photo essay examines quiet human presence, ceremony, and the architecture of gathering."
+      ],
+      "externalUrl": "https://iselemagazine.com/2025/08/30/photo-essay-taslimah-woli/",
+      "publicationName": "Isele Magazine"
+    },
+    {
+      "id": "silent-dialogue",
+      "date": "June 2025",
+      "order": 2,
+      "title": "Silent Dialogue",
+      "author": {
+        "name": "Taslimah Woli",
+        "role": "Documentary Photographer & Researcher",
+        "avatar": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/about/taslimah-profile.webp"
+      },
+      "status": "published",
+      "chapter": "Essay 03",
+      "excerpt": "A visual essay by Taslimah Woli published in Lolwe, exploring facades built across continents that remain standing and quietly blending histories.",
+      "location": "Nigeria",
+      "readTime": "5 min read",
+      "subtitle": "Published in Lolwe — A Visual Essay on Facades & Blended Histories",
+      "coverImage": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/journals/lolwe.webp",
+      "paragraphs": [
+        "A visual essay by Taslimah Woli published in Lolwe, tracing architectural facades built across continents—still standing, still blending histories.",
+        "Read the complete visual essay and full plate sequence directly on Lolwe."
+      ],
+      "externalUrl": "https://lolwe.org/silent-dialogue/",
+      "publicationName": "Lolwe"
+    }
+  ],
+  "siteWide": {
+    "seo": {
+      "home": {
+        "title": "Taslimah Woli — Documentary Photography & Spatial Research",
+        "description": "Documentary photographer based in Nigeria. Quiet, research-led visual observation exploring people, architecture, and inhabited spaces."
+      },
+      "about": {
+        "title": "About Taslimah Woli — Biography & Practice",
+        "description": "Architectural background, documentary methodology, curated exhibitions, and artist residencies."
+      },
+      "prints": {
+        "title": "Limited Edition Archival Prints — Taslimah Woli",
+        "description": "Museum-grade archival pigment prints on 100% cotton rag. Signed and numbered with Certificate of Authenticity."
+      },
+      "contact": {
+        "title": "Contact & Representation — Taslimah Woli",
+        "description": "Direct inquiries for editorial commissions, institutional research, print acquisitions, and studio bookings."
+      },
+      "stories": {
+        "title": "Stories & Bodies of Work — Taslimah Woli",
+        "description": "Long-term personal documentary projects observing human presence in relationship to built spaces and cultural heritage."
+      },
+      "journals": {
+        "title": "Journals & Field Notes — Taslimah Woli",
+        "description": "Field notes, research journals, and writings on light, architecture, labor, and spatial observation."
+      },
+      "assignments": {
+        "title": "Assignments & Commissions — Taslimah Woli",
+        "description": "Editorial and institutional documentary commissions across Africa and internationally."
+      }
+    },
+    "brandName": "TASLIMAH WOLI",
+    "navLabels": {
+      "home": "HOME",
+      "about": "ABOUT",
+      "prints": "PRINTS",
+      "contact": "CONTACT",
+      "stories": "STORIES",
+      "journals": "JOURNALS",
+      "assignments": "ASSIGNMENTS"
+    },
+    "footerText": "© 2026 Taslimah Woli. All rights reserved. Archival documentary photography and spatial research.",
+    "brandSubtitle": "Documentary Photographer & Spatial Researcher",
+    "availabilityBanner": "Woli Taslimah is based in Nigeria, and available for local & international assignments."
+  },
+  "assignments": [
+    {
+      "id": "civic-architecture-nigeria",
+      "year": "2024 – 2026",
+      "order": 0,
+      "title": "Civic Architecture & Urban Fabric",
+      "client": "Architectural Publications & Cultural Foundations",
+      "photos": [
+        {
+          "id": "assignment-photo-civic-architecture-nigeria-0",
+          "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=80",
+          "exif": "35mm · f/5.6 · 1/160s · ISO 100",
+          "order": 0,
+          "caption": "Public atrium and cantilevered clerestory, morning light orientation"
+        },
+        {
+          "id": "assignment-photo-civic-architecture-nigeria-1",
+          "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80",
+          "exif": "45mm · f/4.0 · 1/125s · ISO 125",
+          "order": 1,
+          "caption": "Natural ventilation louvres and shaded circulation spine"
+        },
+        {
+          "id": "assignment-photo-civic-architecture-nigeria-2",
+          "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1400&q=80",
+          "exif": "28mm · f/5.6 · 1/320s · ISO 100",
+          "order": 2,
+          "caption": "Exterior facade perspective showing street interaction and public steps"
+        },
+        {
+          "id": "assignment-photo-civic-architecture-nigeria-3",
+          "url": "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1400&q=80",
+          "exif": "50mm · f/3.5 · 1/200s · ISO 100",
+          "order": 3,
+          "caption": "Material study: cast concrete and regional timber formwork"
+        },
+        {
+          "id": "assignment-photo-civic-architecture-nigeria-4",
+          "url": "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=1400&q=80",
+          "exif": "35mm · f/4.0 · 1/100s · ISO 200",
+          "order": 4,
+          "caption": "Central stair core and vertical lightwell shaft"
+        },
+        {
+          "id": "assignment-photo-civic-architecture-nigeria-5",
+          "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80",
+          "exif": "45mm · f/4.0 · 1/250s · ISO 160",
+          "order": 5,
+          "caption": "Civic plaza interface at dusk with pedestrian flow"
+        }
+      ],
+      "status": "published",
+      "location": "Lagos & Regional Nigeria",
+      "subtitle": "Spatial Studies for Architectural Monographs & Publications",
+      "coverImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+      "leadParagraph": "Commissioned spatial studies documenting public structures, civic infrastructure, and contemporary Nigerian architecture in dialogue with surrounding communities.",
+      "commissionType": "Architectural & Spatial Commission"
+    },
+    {
+      "id": "cultural-heritage-archives",
+      "year": "2024 – 2025",
+      "order": 1,
+      "title": "Cultural Heritage & Craft Archives",
+      "client": "Cultural Foundations & Tell That Story",
+      "photos": [
+        {
+          "id": "assignment-photo-cultural-heritage-archives-0",
+          "url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=80",
+          "exif": "50mm · f/3.5 · 1/200s · ISO 100",
+          "order": 0,
+          "caption": "Traditional joinery workshop and hand-hewn structural timber"
+        },
+        {
+          "id": "assignment-photo-cultural-heritage-archives-1",
+          "url": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1400&q=80",
+          "exif": "45mm · f/2.8 · 1/160s · ISO 160",
+          "order": 1,
+          "caption": "Master artisan inspecting brass foundry molds in afternoon light"
+        },
+        {
+          "id": "assignment-photo-cultural-heritage-archives-2",
+          "url": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1400&q=80",
+          "exif": "35mm · f/4.0 · 1/250s · ISO 100",
+          "order": 2,
+          "caption": "Historic courtyard threshold, clay-rendered compound walls"
+        },
+        {
+          "id": "assignment-photo-cultural-heritage-archives-3",
+          "url": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1400&q=80",
+          "exif": "60mm macro · f/4.0 · 1/125s · ISO 200",
+          "order": 3,
+          "caption": "Archival tools preserved across three generations of craftsmen"
+        },
+        {
+          "id": "assignment-photo-cultural-heritage-archives-4",
+          "url": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1400&q=80",
+          "exif": "50mm · f/2.8 · 1/320s · ISO 125",
+          "order": 4,
+          "caption": "Perimeter trail leading to historic dye pits, Kaduna"
+        },
+        {
+          "id": "assignment-photo-cultural-heritage-archives-5",
+          "url": "https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=1400&q=80",
+          "exif": "45mm · f/5.6 · 1/400s · ISO 100",
+          "order": 5,
+          "caption": "Textile drying racks under harmattan haze, open field"
+        }
+      ],
+      "status": "published",
+      "location": "Benin City & Kaduna, Nigeria",
+      "subtitle": "Fieldwork for Cultural Foundations & Independent Presses",
+      "coverImage": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80",
+      "leadParagraph": "Long-form documentary documentation of traditional craftsmanship, cultural archives, and artisanal communities for institutional publications and heritage research.",
+      "commissionType": "Documentary Research Commission"
+    },
+    {
+      "id": "editorial-environmental-portraits",
+      "year": "2025 – 2026",
+      "order": 2,
+      "title": "Editorial Profiles & Workspace Studies",
+      "client": "Editorial Magazines & Cultural Journals",
+      "photos": [
+        {
+          "id": "assignment-photo-editorial-environmental-portraits-0",
+          "url": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1400&q=80",
+          "exif": "50mm · f/2.0 · 1/250s · ISO 100",
+          "order": 0,
+          "caption": "Architect in archive studio, natural northern window exposure"
+        },
+        {
+          "id": "assignment-photo-editorial-environmental-portraits-1",
+          "url": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1400&q=80",
+          "exif": "45mm · f/2.8 · 1/160s · ISO 160",
+          "order": 1,
+          "caption": "Researcher examining rare botanical folio at study desk"
+        },
+        {
+          "id": "assignment-photo-editorial-environmental-portraits-2",
+          "url": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=1400&q=80",
+          "exif": "85mm · f/2.0 · 1/200s · ISO 200",
+          "order": 2,
+          "caption": "Sculptor in foundry yard, dusk ambient light"
+        },
+        {
+          "id": "assignment-photo-editorial-environmental-portraits-3",
+          "url": "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=1400&q=80",
+          "exif": "35mm · f/2.8 · 1/125s · ISO 200",
+          "order": 3,
+          "caption": "Urban planner reviewing civic transport maps, field office"
+        },
+        {
+          "id": "assignment-photo-editorial-environmental-portraits-4",
+          "url": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1400&q=80",
+          "exif": "50mm · f/1.8 · 1/320s · ISO 100",
+          "order": 4,
+          "caption": "Writer at veranda table, early morning study session"
+        },
+        {
+          "id": "assignment-photo-editorial-environmental-portraits-5",
+          "url": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1400&q=80",
+          "exif": "45mm · f/2.8 · 1/180s · ISO 160",
+          "order": 5,
+          "caption": "Printmaker examining test proof against studio daylight"
+        }
+      ],
+      "status": "published",
+      "location": "Nigeria · Available Internationally",
+      "subtitle": "Environmental Inquiries for Magazines & Cultural Publications",
+      "coverImage": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80",
+      "leadParagraph": "Environmental portraiture and workspace studies situating practitioners, artists, and researchers in relation to the physical spaces they shape.",
+      "commissionType": "Editorial Assignment"
+    },
+    {
+      "id": "institutional-community-initiatives",
+      "year": "2025 – 2026",
+      "order": 3,
+      "title": "Institutional Documentation & Civic Programs",
+      "client": "Organisations, Institutions & Selected Brands",
+      "photos": [
+        {
+          "id": "assignment-photo-institutional-community-initiatives-0",
+          "url": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1400&q=80",
+          "exif": "35mm · f/4.0 · 1/250s · ISO 100",
+          "order": 0,
+          "caption": "Vocational training campus and workshop gathering, Kaduna"
+        },
+        {
+          "id": "assignment-photo-institutional-community-initiatives-1",
+          "url": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1400&q=80",
+          "exif": "50mm · f/2.8 · 1/160s · ISO 160",
+          "order": 1,
+          "caption": "Community library reading room and afternoon study circle"
+        },
+        {
+          "id": "assignment-photo-institutional-community-initiatives-2",
+          "url": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1400&q=80",
+          "exif": "28mm · f/5.6 · 1/400s · ISO 100",
+          "order": 2,
+          "caption": "Solar micro-grid installation in rural cooperative center"
+        },
+        {
+          "id": "assignment-photo-institutional-community-initiatives-3",
+          "url": "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1400&q=80",
+          "exif": "35mm · f/2.8 · 1/200s · ISO 125",
+          "order": 3,
+          "caption": "Primary healthcare center veranda and maternal support group"
+        },
+        {
+          "id": "assignment-photo-institutional-community-initiatives-4",
+          "url": "https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1400&q=80",
+          "exif": "50mm · f/3.5 · 1/250s · ISO 100",
+          "order": 4,
+          "caption": "Community meeting convened in shaded town hall courtyard"
+        },
+        {
+          "id": "assignment-photo-institutional-community-initiatives-5",
+          "url": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=1400&q=80",
+          "exif": "45mm · f/4.0 · 1/320s · ISO 100",
+          "order": 5,
+          "caption": "Youth civic leadership forum in public amphitheater"
+        }
+      ],
+      "status": "published",
+      "location": "Nigeria & West Africa",
+      "subtitle": "Visual Reporting for Organisations & Selected Brands",
+      "coverImage": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80",
+      "leadParagraph": "Comprehensive documentation of social initiatives, civic programs, and educational institutions across Nigeria for institutional publications and program monographs.",
+      "commissionType": "Institutional Documentation"
+    }
+  ],
+  "lastUpdated": "2026-12-26T17:54:53.880Z",
+  "bodiesOfWork": [
+    {
+      "id": "people-and-places",
+      "year": "2022 – Present",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/a-moment-of-stillness.webp",
+      "order": 0,
+      "title": "People and Spaces",
+      "status": "published",
+      "gallery": [
+        {
+          "id": "ps-a-moment-of-stillness",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/a-moment-of-stillness.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 0,
+          "caption": "A Moment of Stillness — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-almajiri-boys",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/almajiri-boys.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 1,
+          "caption": "Almajiri Boys — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-at-the-palace-gates",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/at-the-palace-gates.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 2,
+          "caption": "At the Palace Gates — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-between-services",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/between-services.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 3,
+          "caption": "Between Services — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-children-at-play",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/children-at-play.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 4,
+          "caption": "Children at Play — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-passage",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/passage.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 5,
+          "caption": "Passage — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-the-cross",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/the-cross.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 6,
+          "caption": "The Cross — People and Spaces, Nigeria."
+        },
+        {
+          "id": "ps-the-threshold",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/people-and-spaces/the-threshold.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 7,
+          "caption": "The Threshold — People and Spaces, Nigeria."
+        }
+      ],
+      "tagline": "INHABITED SPACES & DAILY LIFE",
+      "category": "Stories",
+      "imageAlt": "People and Spaces — Documentary photography by Taslimah Woli",
+      "location": "Nigeria",
+      "description": "Her most expansive body of work, observing people in relation to the spaces they inhabit. Rooted in architectural training, each composition considers how built forms, domestic thresholds, and streets frame daily human presence.",
+      "layoutBTitle": "PEOPLE AND SPACES",
+      "projectStatement": "Her most expansive body of work, observing people in relation to the spaces they inhabit. Rooted in architectural training, each composition considers how built forms, domestic thresholds, and streets frame daily human presence."
+    },
+    {
+      "id": "campus",
+      "year": "2023 – Present",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/01.webp",
+      "order": 1,
+      "title": "Campus",
+      "status": "published",
+      "gallery": [
+        {
+          "id": "campus-01",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/01.webp",
+          "exif": "2400x1600 · Archival Digital",
+          "order": 0,
+          "caption": "Campus Study I — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-02",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/02.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 1,
+          "caption": "Campus Study II — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-03",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/03.webp",
+          "exif": "1801x2400 · Archival Digital",
+          "order": 2,
+          "caption": "Campus Study III — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-04",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/04.webp",
+          "exif": "1800x2400 · Archival Digital",
+          "order": 3,
+          "caption": "Campus Study IV — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-05",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/05.webp",
+          "exif": "1802x2400 · Archival Digital",
+          "order": 4,
+          "caption": "Campus Study V — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-06",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/06.webp",
+          "exif": "1800x2400 · Archival Digital",
+          "order": 5,
+          "caption": "Campus Study VI — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-07",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/07.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 6,
+          "caption": "Campus Study VII — Architectural & Student Presence, Nigeria."
+        },
+        {
+          "id": "campus-08",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/campus/08.webp",
+          "exif": "1600x2400 · Archival Digital",
+          "order": 7,
+          "caption": "Campus Study VIII — Architectural & Student Presence, Nigeria."
+        }
+      ],
+      "tagline": "INSTITUTIONAL GROUNDS & STUDENT RHYTHMS",
+      "category": "Stories",
+      "imageAlt": "Campus — Documentary photography by Taslimah Woli",
+      "location": "Nigeria",
+      "description": "An architectural and documentary inquiry into institutional grounds, modernist walkways, and student rhythms—reviewed and validated at the Photographer's Studio Visit with Amanda Iheme at Alliance Française Lagos.",
+      "layoutBTitle": "CAMPUS",
+      "projectStatement": "An architectural and documentary inquiry into institutional grounds, modernist walkways, and student rhythms—reviewed and validated at the Photographer's Studio Visit with Amanda Iheme at Alliance Française Lagos."
+    },
+    {
+      "id": "built-for-another-time",
+      "year": "In Development",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/01.webp",
+      "order": 2,
+      "title": "Built for Another Time",
+      "status": "published",
+      "gallery": [
+        {
+          "id": "bfat-01",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/01.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 0,
+          "caption": "Built for Another Time, Plate I — Nigeria."
+        },
+        {
+          "id": "bfat-02",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/02.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 1,
+          "caption": "Built for Another Time, Plate II — Nigeria."
+        },
+        {
+          "id": "bfat-03",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/03.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 2,
+          "caption": "Built for Another Time, Plate III — Nigeria."
+        },
+        {
+          "id": "bfat-04",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/04.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 3,
+          "caption": "Built for Another Time, Plate IV — Nigeria."
+        },
+        {
+          "id": "bfat-05",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/05.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 4,
+          "caption": "Built for Another Time, Plate V — Nigeria."
+        },
+        {
+          "id": "bfat-06",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/06.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 5,
+          "caption": "Built for Another Time, Plate VI — Nigeria."
+        },
+        {
+          "id": "bfat-07",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/07.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 6,
+          "caption": "Built for Another Time, Plate VII — Nigeria."
+        },
+        {
+          "id": "bfat-08",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/built-for-another-time/08.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 7,
+          "caption": "Built for Another Time, Plate VIII — Nigeria."
+        }
+      ],
+      "tagline": "IN DEVELOPMENT · ARCHITECTURAL INQUIRY",
+      "category": "Stories",
+      "imageAlt": "Built for Another Time — Documentary photography by Taslimah Woli",
+      "location": "Nigeria",
+      "description": "An ongoing project in development, demonstrating the architectural rigor and spatial eye brought to editorial and commissioned documentary work.",
+      "layoutBTitle": "BUILT FOR ANOTHER TIME",
+      "projectStatement": "An ongoing project in development, demonstrating the architectural rigor and spatial eye brought to editorial and commissioned documentary work."
+    },
+    {
+      "id": "wood-becoming",
+      "year": "In Development",
+      "image": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/01.webp",
+      "order": 3,
+      "title": "Wood, Becoming",
+      "status": "published",
+      "gallery": [
+        {
+          "id": "wood-01",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/01.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 0,
+          "caption": "Wood, Becoming, Plate I — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-02",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/02.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 1,
+          "caption": "Wood, Becoming, Plate II — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-03",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/03.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 2,
+          "caption": "Wood, Becoming, Plate III — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-04",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/04.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 3,
+          "caption": "Wood, Becoming, Plate IV — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-05",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/05.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 4,
+          "caption": "Wood, Becoming, Plate V — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-06",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/06.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 5,
+          "caption": "Wood, Becoming, Plate VI — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-07",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/07.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 6,
+          "caption": "Wood, Becoming, Plate VII — Materiality & Labor, Nigeria."
+        },
+        {
+          "id": "wood-08",
+          "url": "https://oqrucfzkkixtkycjgntw.supabase.co/storage/v1/object/public/portfolio-media/stories/wood-becoming/08.webp",
+          "exif": "2400x1800 · Archival Digital",
+          "order": 7,
+          "caption": "Wood, Becoming, Plate VIII — Materiality & Labor, Nigeria."
+        }
+      ],
+      "tagline": "IN DEVELOPMENT · RESEARCH-LED DOCUMENTARY",
+      "category": "Stories",
+      "imageAlt": "Wood, Becoming — Documentary photography by Taslimah Woli",
+      "location": "Nigeria",
+      "description": "A research-led documentary project supported by grants, investigating timber extraction, sawmill waterways, and woodworking traditions in Nigeria. This project marks the direction my personal practice is moving toward.",
+      "layoutBTitle": "WOOD, BECOMING",
+      "projectStatement": "A research-led documentary project supported by grants, investigating timber extraction, sawmill waterways, and woodworking traditions in Nigeria. This project marks the direction my personal practice is moving toward."
+    },
+    {
+      "id": "civic-architecture",
+      "year": "2024 – 2026",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=75",
+      "order": 4,
+      "title": "Civic Architecture & Urban Fabric",
+      "status": "draft",
+      "gallery": [
+        {
+          "id": "img-civic-architecture-0",
+          "url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=75",
+          "exif": "35mm · f/5.6 · 1/160s · ISO 100",
+          "order": 0,
+          "caption": "Public atrium and cantilevered clerestory, morning light orientation"
+        },
+        {
+          "id": "img-civic-architecture-1",
+          "url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=75",
+          "exif": "45mm · f/4.0 · 1/125s · ISO 125",
+          "order": 1,
+          "caption": "Natural ventilation louvres and shaded circulation spine"
+        }
+      ],
+      "tagline": "SPATIAL COMMISSIONS & MONOGRAPHS",
+      "category": "Assignments",
+      "imageAlt": "Commissioned architectural documentation of civic space in Nigeria by Taslimah Woli",
+      "location": "Lagos & Regional Nigeria",
+      "description": "Commissioned spatial studies documenting public structures, civic infrastructure, and contemporary architecture in dialogue with surrounding communities.",
+      "layoutBTitle": "CIVIC ARCHITECTURE",
+      "projectStatement": "Commissioned spatial studies documenting public structures, civic infrastructure, and contemporary architecture in dialogue with surrounding communities."
+    },
+    {
+      "id": "cultural-heritage",
+      "year": "2024 – 2025",
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=75",
+      "order": 5,
+      "title": "Cultural Heritage & Craft Archives",
+      "status": "draft",
+      "gallery": [
+        {
+          "id": "img-cultural-heritage-0",
+          "url": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1400&q=75",
+          "exif": "50mm · f/3.5 · 1/200s · ISO 100",
+          "order": 0,
+          "caption": "Traditional joinery workshop and hand-hewn structural timber"
+        },
+        {
+          "id": "img-cultural-heritage-1",
+          "url": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1400&q=75",
+          "exif": "45mm · f/2.8 · 1/160s · ISO 160",
+          "order": 1,
+          "caption": "Master artisan inspecting brass foundry molds in afternoon light"
+        }
+      ],
+      "tagline": "DOCUMENTARY RESEARCH COMMISSIONS",
+      "category": "Assignments",
+      "imageAlt": "Documentary fieldwork on traditional craftsmanship by Taslimah Woli",
+      "location": "Benin City & Kaduna, Nigeria",
+      "description": "Long-form documentary documentation of traditional craftsmanship, cultural archives, and artisanal communities for institutional publications and heritage research.",
+      "layoutBTitle": "CULTURAL HERITAGE ARCHIVES",
+      "projectStatement": "Long-form documentary documentation of traditional craftsmanship, cultural archives, and artisanal communities for institutional publications and heritage research."
+    }
+  ],
+  "contactDesks": [
+    {
+      "id": "desk-1",
+      "tel": "Direct inquiry via email",
+      "city": "COMMISSIONS & EDITORIAL",
+      "role": "Publications & Cultural Institutions",
+      "email": "taslimahwoli@gmail.com",
+      "order": 0,
+      "postal": "Local & International Coverage",
+      "address": "Direct commissioning desk for documentary, architectural, and editorial assignments."
+    },
+    {
+      "id": "desk-2",
+      "tel": "Field bookings & consultations",
+      "city": "STUDIO & ARCHIVE",
+      "role": "Primary Practice & Field Research",
+      "email": "taslimahwoli@gmail.com",
+      "order": 1,
+      "postal": "Nigeria · Operating Nationally & Across Africa",
+      "address": "Research-led documentary projects, long-term archives, and institutional collaborations."
+    },
+    {
+      "id": "desk-3",
+      "tel": "Framing & acquisition inquiries",
+      "city": "PRINT EDITIONS",
+      "role": "Curators, Collectors & Private Acquisitions",
+      "email": "taslimahwoli@gmail.com",
+      "order": 2,
+      "postal": "Insured worldwide shipping & crating",
+      "address": "Limited edition archival pigment prints on 100% cotton rag, signed and numbered with Certificate of Authenticity."
+    }
+  ]
+}
