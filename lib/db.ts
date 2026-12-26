@@ -448,7 +448,7 @@ export async function checkUserExistsInDB(
 
   // Fallback check against REGISTERED_USERS
   const fallbackUsers = [
-    { email: 'taslimah@taslimahwoli.com', username: 'taslimah' },
+    { email: 'taslimahwoli@gmail.com', username: 'taslimah' },
     { email: 'israeloludele23@gmail.com', username: 'ohayo' },
   ];
 

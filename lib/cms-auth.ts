@@ -21,7 +21,7 @@ export const REGISTERED_USERS: Record<string, CMSUserAccount> = {
   owner: {
     id: 'user-taslimah',
     username: 'taslimah',
-    email: 'taslimah@taslimahwoli.com',
+    email: 'taslimahwoli@gmail.com',
     role: 'owner',
     name: 'Taslimah Woli',
   },
