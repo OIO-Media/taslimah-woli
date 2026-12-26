@@ -3,35 +3,22 @@
 import { useState, useEffect, useCallback, useSyncExternalStore } from 'react';
 import { FullCMSData, CMSState } from './cms-types';
 import { INITIAL_CMS_DATA } from './cms-defaults';
+import { getStoredSession } from './cms-client';
 
-const CMS_STORAGE_KEY = 'wolitaslimah_cms_v4_state';
+const CMS_STORAGE_KEY = 'wolitaslimah_cms_v5_state';
 const CMS_EVENT_KEY = 'wolitaslimah:cms-state-change';
 
 const DEFAULT_STATE: CMSState = {
   published: INITIAL_CMS_DATA,
   draft: INITIAL_CMS_DATA,
   hasUnpublishedChanges: false,
-  lastPublishedAt: new Date().toISOString(),
-  lastSavedAt: new Date().toISOString(),
+  lastPublishedAt: INITIAL_CMS_DATA.lastUpdated,
+  lastSavedAt: INITIAL_CMS_DATA.lastUpdated,
 };
 
 let memoryState: CMSState | null = null;
-
-function upgradeDataIfNeeded(data: FullCMSData): FullCMSData {
-  if (!data || !data.journals) return data;
-  const upgradedJournals = data.journals.map((j) => {
-    const initialMatch = INITIAL_CMS_DATA.journals.find((ij) => ij.id === j.id);
-    if (initialMatch && (!j.bodyHtml || (!j.bodyHtml.includes('<h2>') && !j.bodyHtml.includes('<figure')))) {
-      return {
-        ...j,
-        bodyHtml: initialMatch.bodyHtml,
-        paragraphs: initialMatch.paragraphs,
-      };
-    }
-    return j;
-  });
-  return { ...data, journals: upgradedJournals };
-}
+let remoteSyncPromise: Promise<void> | null = null;
+let hasSyncedRemote = false;
 
 function loadStoredState(): CMSState {
   if (typeof window === 'undefined') {
@@ -41,14 +28,14 @@ function loadStoredState(): CMSState {
     const raw = localStorage.getItem(CMS_STORAGE_KEY);
     if (!raw) return DEFAULT_STATE;
     const parsed = JSON.parse(raw);
-    const published = upgradeDataIfNeeded(parsed.published || INITIAL_CMS_DATA);
-    const draft = upgradeDataIfNeeded(parsed.draft || parsed.published || INITIAL_CMS_DATA);
+    const published = parsed.published || INITIAL_CMS_DATA;
+    const draft = parsed.draft || parsed.published || INITIAL_CMS_DATA;
     return {
       published,
       draft,
       hasUnpublishedChanges: !!parsed.hasUnpublishedChanges,
-      lastPublishedAt: parsed.lastPublishedAt || new Date().toISOString(),
-      lastSavedAt: parsed.lastSavedAt || new Date().toISOString(),
+      lastPublishedAt: parsed.lastPublishedAt || published.lastUpdated || new Date().toISOString(),
+      lastSavedAt: parsed.lastSavedAt || draft.lastUpdated || new Date().toISOString(),
     };
   } catch (err) {
     console.error('Failed to load CMS state from localStorage:', err);
@@ -92,7 +79,63 @@ function subscribe(onStoreChange: () => void) {
 }
 
 /**
- * Hook to access and update CMS content
+ * Fetch live published CMS content from Supabase via /api/cms/content
+ * and hydrate memoryState + localStorage once per page load.
+ */
+export function syncPublishedFromServer(force = false): Promise<void> {
+  if (typeof window === 'undefined') return Promise.resolve();
+  if (hasSyncedRemote && !force) return Promise.resolve();
+  if (remoteSyncPromise && !force) return remoteSyncPromise;
+
+  remoteSyncPromise = (async () => {
+    try {
+      const res = await fetch('/api/cms/content', { cache: 'no-store' });
+      if (!res.ok) return;
+      const json = await res.json();
+      const serverPublished: FullCMSData | undefined = json?.content;
+      if (!serverPublished || !Array.isArray(serverPublished.stories)) return;
+
+      const current = getSnapshot();
+      const updatedState: CMSState = {
+        ...current,
+        published: serverPublished,
+        draft: current.hasUnpublishedChanges ? current.draft : serverPublished,
+        lastPublishedAt: serverPublished.lastUpdated || new Date().toISOString(),
+        lastSavedAt: current.hasUnpublishedChanges
+          ? current.lastSavedAt
+          : serverPublished.lastUpdated || new Date().toISOString(),
+      };
+      hasSyncedRemote = true;
+      persistState(updatedState);
+    } catch (err) {
+      console.warn('[CMS] Could not sync live content from server:', err);
+    } finally {
+      remoteSyncPromise = null;
+    }
+  })();
+
+  return remoteSyncPromise;
+}
+
+async function pushToServer(action: 'save_draft' | 'publish', data: FullCMSData) {
+  try {
+    const session = getStoredSession();
+    if (!session?.token) return;
+    await fetch('/api/cms/content', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Authorization: `Bearer ${session.token}`,
+      },
+      body: JSON.stringify({ action, data }),
+    });
+  } catch (err) {
+    console.warn(`[CMS] Remote ${action} failed:`, err);
+  }
+}
+
+/**
+ * Hook to access and update CMS content (Admin Dashboard)
  */
 export function useCMS() {
   const state = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
@@ -100,9 +143,9 @@ export function useCMS() {
 
   useEffect(() => {
     setIsClient(true);
+    syncPublishedFromServer();
   }, []);
 
-  // Update draft (autosave or explicit save)
   const saveDraft = useCallback((updater: Partial<FullCMSData> | ((prev: FullCMSData) => FullCMSData)) => {
     const current = getSnapshot();
     const nextDraft: FullCMSData = typeof updater === 'function'
@@ -116,10 +159,10 @@ export function useCMS() {
       lastSavedAt: new Date().toISOString(),
     };
     persistState(updatedState);
+    void pushToServer('save_draft', nextDraft);
     return updatedState;
   }, []);
 
-  // Publish draft to live public site
   const publishDraft = useCallback(() => {
     const current = getSnapshot();
     const publishedAt = new Date().toISOString();
@@ -137,10 +180,10 @@ export function useCMS() {
       lastSavedAt: publishedAt,
     };
     persistState(updatedState);
+    void pushToServer('publish', publishedContent);
     return updatedState;
   }, []);
 
-  // Discard draft changes and restore published state
   const discardDraft = useCallback(() => {
     const current = getSnapshot();
     const updatedState: CMSState = {
@@ -153,7 +196,6 @@ export function useCMS() {
     return updatedState;
   }, []);
 
-  // Reset everything to original defaults
   const resetAllToFactoryDefaults = useCallback(() => {
     persistState(DEFAULT_STATE);
     return DEFAULT_STATE;
@@ -174,9 +216,14 @@ export function useCMS() {
 }
 
 /**
- * Lightweight hook for public-facing pages to read the published content
+ * Lightweight hook for public-facing pages to read live published content from Supabase
  */
 export function usePublishedContent(): FullCMSData {
   const state = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
+
+  useEffect(() => {
+    syncPublishedFromServer();
+  }, []);
+
   return state.published;
 }

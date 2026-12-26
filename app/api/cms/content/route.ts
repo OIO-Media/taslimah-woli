@@ -12,7 +12,7 @@ import {
 let cachedContent = INITIAL_CMS_DATA;
 let cachedDraft = INITIAL_CMS_DATA;
 
-export const dynamic = 'force-static';
+export const dynamic = 'force-dynamic';
 
 export async function GET(req: NextRequest) {
   try {
@@ -26,12 +26,18 @@ export async function GET(req: NextRequest) {
         return NextResponse.json({ error: 'Unauthorized to view drafts' }, { status: 401 });
       }
       const dbDraft = await getDraftContentFromDB();
-      return NextResponse.json({ content: dbDraft || cachedDraft });
+      return NextResponse.json(
+        { content: dbDraft || cachedDraft },
+        { headers: { 'Cache-Control': 'no-store' } }
+      );
     }
 
-    // Publicly available published content
+    // Publicly available published content from Supabase
     const dbPublished = await getPublishedContentFromDB();
-    return NextResponse.json({ content: dbPublished || cachedContent });
+    return NextResponse.json(
+      { content: dbPublished || cachedContent },
+      { headers: { 'Cache-Control': 'public, s-maxage=15, stale-while-revalidate=60' } }
+    );
   } catch {
     return NextResponse.json({ content: cachedContent });
   }
