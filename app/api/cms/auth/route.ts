@@ -30,7 +30,7 @@ function maskEmail(email: string): string {
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { action, username, password, token, route, recoveryKey, newPassword, otp, email } = body;
+    const { action, username, password, currentPassword, token, route, recoveryKey, newPassword, otp, email } = body;
 
     // Verify existing token
     if (action === 'verify') {
@@ -38,6 +38,58 @@ export async function POST(req: NextRequest) {
         return NextResponse.json({ valid: false, error: 'Invalid or expired session' }, { status: 401 });
       }
       return NextResponse.json({ valid: true });
+    }
+
+    // Authenticated in-dashboard password change
+    if (action === 'change-password') {
+      const authHeader = req.headers.get('authorization') || '';
+      const bearerToken = authHeader.replace('Bearer ', '').trim() || token || '';
+      if (!bearerToken || !verifySessionToken(bearerToken)) {
+        return NextResponse.json({ error: 'Your session has expired. Please sign in again.' }, { status: 401 });
+      }
+
+      if (!username || !currentPassword || !newPassword) {
+        return NextResponse.json(
+          { error: 'Current password and new password are required.' },
+          { status: 400 }
+        );
+      }
+
+      if (newPassword.length < 8) {
+        return NextResponse.json(
+          { error: 'New password must be at least 8 characters long.' },
+          { status: 400 }
+        );
+      }
+
+      if (currentPassword === newPassword) {
+        return NextResponse.json(
+          { error: 'New password must be different from your current password.' },
+          { status: 400 }
+        );
+      }
+
+      const verifyRes = await verifyUserCredentialsFromDB(username, currentPassword);
+      if (!verifyRes.success) {
+        return NextResponse.json(
+          { error: 'Current password is incorrect.' },
+          { status: 401 }
+        );
+      }
+
+      const updateRes = await resetUserPasswordInDB(username, newPassword);
+      if (!updateRes.success) {
+        return NextResponse.json(
+          { error: updateRes.error || 'Failed to update password in database.' },
+          { status: 500 }
+        );
+      }
+
+      resetLoginAttempts(username.toLowerCase());
+      return NextResponse.json({
+        success: true,
+        message: 'Password updated successfully.',
+      });
     }
 
     // Send OTP to email

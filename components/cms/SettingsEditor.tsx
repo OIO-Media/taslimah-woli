@@ -2,7 +2,8 @@
 
 import React, { useState } from 'react';
 import { SiteWideCMS, PageSEO } from '@/lib/cms-types';
-import { Globe, Search, Shield, RefreshCw } from 'lucide-react';
+import { getStoredSession } from '@/lib/cms-client';
+import { Globe, Search, Shield, RefreshCw, Lock, Eye, EyeOff, CheckCircle2, AlertCircle } from 'lucide-react';
 
 interface SettingsEditorProps {
   settings: SiteWideCMS;
@@ -16,6 +17,72 @@ export const SettingsEditor: React.FC<SettingsEditorProps> = ({
   onResetDefaults,
 }) => {
   const [activeSeoTab, setActiveSeoTab] = useState<keyof SiteWideCMS['seo']>('home');
+
+  // Change Password card state
+  const [currentPassword, setCurrentPassword] = useState('');
+  const [newPassword, setNewPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
+  const [showCurrent, setShowCurrent] = useState(false);
+  const [showNew, setShowNew] = useState(false);
+  const [showConfirm, setShowConfirm] = useState(false);
+  const [pwLoading, setPwLoading] = useState(false);
+  const [pwError, setPwError] = useState<string | null>(null);
+  const [pwSuccess, setPwSuccess] = useState<string | null>(null);
+
+  const session = getStoredSession();
+
+  const handleChangePassword = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setPwError(null);
+    setPwSuccess(null);
+
+    if (!session?.token || !session?.user?.username) {
+      setPwError('No active session found. Please sign in again.');
+      return;
+    }
+    if (!currentPassword || !newPassword || !confirmPassword) {
+      setPwError('Please fill in all password fields.');
+      return;
+    }
+    if (newPassword.length < 8) {
+      setPwError('New password must be at least 8 characters long.');
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      setPwError('New password and confirmation do not match.');
+      return;
+    }
+
+    setPwLoading(true);
+    try {
+      const res = await fetch('/api/cms/auth', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${session.token}`,
+        },
+        body: JSON.stringify({
+          action: 'change-password',
+          username: session.user.username,
+          currentPassword,
+          newPassword,
+        }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.success) {
+        setPwError(data.error || 'Failed to update password.');
+      } else {
+        setPwSuccess(data.message || 'Password updated successfully.');
+        setCurrentPassword('');
+        setNewPassword('');
+        setConfirmPassword('');
+      }
+    } catch {
+      setPwError('Network error while updating password.');
+    } finally {
+      setPwLoading(false);
+    }
+  };
 
   const handleUpdateNav = (key: keyof SiteWideCMS['navLabels'], value: string) => {
     onChange({
@@ -199,13 +266,131 @@ export const SettingsEditor: React.FC<SettingsEditorProps> = ({
               {settings.seo[activeSeoTab]?.title || 'Taslimah Woli'}
             </p>
             <p className="text-emerald-800 text-[11px] truncate">
-              https://taslimah-woli.pages.dev{activeSeoTab === 'home' ? '' : `/${activeSeoTab}`}
+              https://www.taslimahwoli.com{activeSeoTab === 'home' ? '' : `/${activeSeoTab}`}
             </p>
             <p className="text-[#3e4143] text-xs line-clamp-2">
               {settings.seo[activeSeoTab]?.description || 'Documentary photography and spatial research.'}
             </p>
           </div>
         </div>
+      </section>
+
+      {/* Account Security: Change Password */}
+      <section className="bg-white border border-[#caccca] rounded-2xl p-6 sm:p-8 space-y-5 shadow-xs">
+        <div className="flex items-start justify-between gap-4 border-b border-[#eeefef] pb-4">
+          <div className="flex items-center gap-3">
+            <div className="w-9 h-9 rounded-xl bg-[#18191b] text-[#eeefef] flex items-center justify-center shrink-0">
+              <Lock className="w-4 h-4" />
+            </div>
+            <div>
+              <h3 className="font-serif-luxury text-lg text-[#18191b] uppercase tracking-wider">
+                Account Security &amp; Password
+              </h3>
+              <p className="font-sans-clean text-xs text-[#8c8e90]">
+                Update your CMS login password directly without signing out.
+                {session?.user?.email ? ` Signed in as ${session.user.username} (${session.user.email}).` : ''}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <form onSubmit={handleChangePassword} className="space-y-4 max-w-lg">
+          {pwError && (
+            <div className="p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-sans-clean flex items-center gap-2">
+              <AlertCircle className="w-4 h-4 shrink-0" />
+              <span>{pwError}</span>
+            </div>
+          )}
+
+          {pwSuccess && (
+            <div className="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-sans-clean flex items-center gap-2">
+              <CheckCircle2 className="w-4 h-4 shrink-0" />
+              <span>{pwSuccess}</span>
+            </div>
+          )}
+
+          <div>
+            <label className="block text-xs font-sans-clean font-semibold uppercase tracking-wider text-[#18191b] mb-1">
+              Current Password
+            </label>
+            <div className="relative">
+              <input
+                type={showCurrent ? 'text' : 'password'}
+                value={currentPassword}
+                onChange={(e) => setCurrentPassword(e.target.value)}
+                placeholder="Enter current password"
+                autoComplete="current-password"
+                className="w-full text-xs pl-3.5 pr-10 py-2.5 rounded-lg border border-[#caccca] bg-white text-[#18191b] focus:outline-none focus:border-[#18191b]"
+              />
+              <button
+                type="button"
+                onClick={() => setShowCurrent((v) => !v)}
+                aria-label={showCurrent ? 'Hide current password' : 'Show current password'}
+                className="absolute right-3 top-1/2 -translate-y-1/2 text-[#8c8e90] hover:text-[#18191b]"
+              >
+                {showCurrent ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+              </button>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label className="block text-xs font-sans-clean font-semibold uppercase tracking-wider text-[#18191b] mb-1">
+                New Password
+              </label>
+              <div className="relative">
+                <input
+                  type={showNew ? 'text' : 'password'}
+                  value={newPassword}
+                  onChange={(e) => setNewPassword(e.target.value)}
+                  placeholder="Min. 8 characters"
+                  autoComplete="new-password"
+                  className="w-full text-xs pl-3.5 pr-10 py-2.5 rounded-lg border border-[#caccca] bg-white text-[#18191b] focus:outline-none focus:border-[#18191b]"
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowNew((v) => !v)}
+                  aria-label={showNew ? 'Hide new password' : 'Show new password'}
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-[#8c8e90] hover:text-[#18191b]"
+                >
+                  {showNew ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                </button>
+              </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-sans-clean font-semibold uppercase tracking-wider text-[#18191b] mb-1">
+                Confirm New Password
+              </label>
+              <div className="relative">
+                <input
+                  type={showConfirm ? 'text' : 'password'}
+                  value={confirmPassword}
+                  onChange={(e) => setConfirmPassword(e.target.value)}
+                  placeholder="Re-enter new password"
+                  autoComplete="new-password"
+                  className="w-full text-xs pl-3.5 pr-10 py-2.5 rounded-lg border border-[#caccca] bg-white text-[#18191b] focus:outline-none focus:border-[#18191b]"
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowConfirm((v) => !v)}
+                  aria-label={showConfirm ? 'Hide confirm password' : 'Show confirm password'}
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-[#8c8e90] hover:text-[#18191b]"
+                >
+                  {showConfirm ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <button
+            type="submit"
+            disabled={pwLoading}
+            className="px-5 py-2.5 bg-[#18191b] hover:bg-[#3e4143] disabled:opacity-50 text-[#eeefef] rounded-lg text-xs font-sans-clean font-semibold uppercase tracking-wider transition-colors"
+          >
+            {pwLoading ? 'Updating Password...' : 'Update Password'}
+          </button>
+        </form>
       </section>
 
       {/* System Factory Defaults Reset */}
